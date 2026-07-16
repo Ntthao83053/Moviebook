@@ -1,0 +1,17 @@
+RewriteEngine On
+RewriteBase /api/
+
+# Cho phép OPTIONS (CORS)
+RewriteCond %{REQUEST_METHOD} OPTIONS
+RewriteRule ^(.*)$ $1 [R=204,L]
+
+# Rewrite tất cả request về index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php?url=$1 [QSA,L]
+
+# Bảo mật
+<Files ".env">
+    Order allow,deny
+    Deny from all
+</Files>

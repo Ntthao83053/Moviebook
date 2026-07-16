@@ -1,0 +1,23 @@
+# React
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# PHP
+backend/vendor/
+backend/.env
+backend/node_modules/
+
+# Upload
+backend/uploads/avatars/
+
+# Logs
+backend/storage/php-error.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
