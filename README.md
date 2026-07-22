@@ -110,6 +110,81 @@ Cài đặt các phần mềm sau trước khi chạy dự án:
 * Visual Studio Code 
 
 ---
+# Các lệnh cài đặt và chạy dự án
+
+## 1. Cài đặt thư viện Backend
+
+Cài đặt PHPMailer:
+
+```bash
+composer require phpmailer/phpmailer
+```
+
+Cập nhật Composer Autoload:
+
+```bash
+composer dump-autoload
+```
+
+---
+
+## 2. Khởi động Backend
+
+Di chuyển vào thư mục backend:
+
+```bash
+cd backend
+```
+
+Chạy máy chủ PHP:
+
+```bash
+php -S localhost:8000
+```
+
+---
+
+## 3. Cài đặt Frontend
+
+Di chuyển vào thư mục frontend:
+
+```bash
+cd frontend
+```
+
+Cài đặt các thư viện của dự án:
+
+```bash
+npm install
+```
+
+Khởi động Frontend:
+
+```bash
+npm run dev
+```
+
+---
+
+## 4. Build dự án (khi deploy)
+
+```bash
+npm run build
+```
+
+---
+
+## 5. Cơ sở dữ liệu
+
+* Khởi động Apache và MySQL bằng XAMPP hoặc Laragon.
+* Tạo cơ sở dữ liệu MySQL.
+* Import file:
+
+```text
+database_import.sql
+```
+
+* Cập nhật file `.env` theo thông tin kết nối MySQL trên máy.
 
 # Hướng dẫn cài đặt
 
