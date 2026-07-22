@@ -17,6 +17,8 @@ Ngoài ra, hệ thống còn có trang quản trị dành cho quản trị viên
 
 # Công nghệ sử dụng
 
+Dự án được xây dựng theo kiến trúc tách biệt giữa Frontend và Backend nhằm giúp việc phát triển, bảo trì và mở rộng hệ thống dễ dàng hơn.
+
 ## Frontend
 
 * React 18
