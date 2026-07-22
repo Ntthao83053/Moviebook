@@ -4,9 +4,11 @@
 
 ## Giới thiệu
 
-MovieBook là website được xây dựng nhằm hỗ trợ người dùng tìm kiếm, khám phá, đánh giá và thảo luận về các tác phẩm phim và sách. Hệ thống cung cấp thông tin chi tiết của từng tác phẩm, cho phép người dùng đánh giá bằng số sao, bình luận, trả lời bình luận và tìm kiếm theo nhu cầu.
+MovieBook là hệ thống hỗ trợ người dùng khám phá, đánh giá và chia sẻ cảm nhận về các tác phẩm phim và sách trên một nền tảng trực tuyến.
 
-Ngoài các chức năng dành cho người dùng, hệ thống còn cung cấp trang quản trị giúp quản lý dữ liệu tác phẩm và thể loại, hỗ trợ việc cập nhật nội dung nhanh chóng và thuận tiện.
+Website cung cấp các chức năng tìm kiếm, xem thông tin chi tiết, đánh giá bằng số sao, bình luận và trả lời bình luận, giúp người dùng dễ dàng trao đổi ý kiến về từng tác phẩm.
+
+Ngoài ra, hệ thống còn có trang quản trị dành cho quản trị viên để quản lý phim, sách, thể loại và nội dung của hệ thống.
 
 # Thông tin đồ án
 
