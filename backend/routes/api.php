@@ -65,6 +65,21 @@ $router->get('/tacpham/{id}', function() {
     (new App\Controllers\TacPhamController())->show();
 });
 
+$router->post('/tacpham', function() {
+    require_once __DIR__ . '/../app/Controllers/TacPhamController.php';
+    (new App\Controllers\TacPhamController())->store();
+});
+
+$router->put('/tacpham/{id}', function() {
+    require_once __DIR__ . '/../app/Controllers/TacPhamController.php';
+    (new App\Controllers\TacPhamController())->update();
+});
+
+$router->delete('/tacpham/{id}', function() {
+    require_once __DIR__ . '/../app/Controllers/TacPhamController.php';
+    (new App\Controllers\TacPhamController())->destroy();
+});
+
 $router->get('/tacpham/{id}/similar', function() {
     require_once __DIR__ . '/../app/Controllers/TacPhamController.php';
     (new App\Controllers\TacPhamController())->similar();
