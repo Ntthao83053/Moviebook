@@ -1,11 +1,7 @@
 import { useState } from 'react';
 import { FaStar } from 'react-icons/fa';
 
-/**
- * Thang điểm 1-10, hiển thị dạng 5 sao (mỗi sao = 2 điểm) để gọn giao diện.
- * value: điểm hiện tại (1-10) - có thể null nếu người dùng chưa đánh giá.
- * onRate(diem10): callback khi người dùng bấm chọn điểm.
- */
+
 const RatingStars = ({ value = 0, onRate, size = 32, readOnly = false }) => {
   const [hover, setHover] = useState(0);
 
