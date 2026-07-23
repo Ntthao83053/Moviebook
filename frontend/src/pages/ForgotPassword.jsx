@@ -7,7 +7,7 @@ import api from '../api/api';
 const ForgotPassword = () => {
   const [email, setEmail] = useState('');
   const [loading, setLoading] = useState(false);
-  const [demoOtp, setDemoOtp] = useState(null); // OTP hiển thị trực tiếp (dành cho admin)
+  const [demoOtp, setDemoOtp] = useState(null); 
   const navigate = useNavigate();
 
   const handleSubmit = async (e) => {
