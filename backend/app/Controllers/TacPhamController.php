@@ -171,13 +171,7 @@ class TacPhamController extends Controller
         }
     }
 
-    /**
-     * Lấy ID từ URL.
-     * Hỗ trợ:
-     * /tacpham/1
-     * /tacpham/1/similar
-     * /tacpham/1/trend
-     */
+    
     private function getIdFromUrl()
     {
         $path = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
