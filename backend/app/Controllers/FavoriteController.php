@@ -30,13 +30,7 @@ class FavoriteController extends Controller
         $this->success('Danh sách yêu thích', $data);
     }
 
-    /**
-     * POST /favorites
-     * Body:
-     * {
-     *    tac_pham_id
-     * }
-     */
+    
     public function store()
     {
         \App\Middleware\AuthMiddleware::check();
@@ -73,9 +67,7 @@ class FavoriteController extends Controller
         }
     }
 
-    /**
-     * DELETE /favorites/{id}
-     */
+    
     public function destroy()
     {
         \App\Middleware\AuthMiddleware::check();
@@ -110,28 +102,7 @@ class FavoriteController extends Controller
         }
     }
 
-    /**
-     * GET /favorites/check/{id}
-     */
-    // public function check()
-    // {
-    //     \App\Middleware\AuthMiddleware::check();
-
-
-    //     $tacPhamId = (int)($_GET['id'] ?? 0);
-
-    //     $exists = $this->favoriteModel->exists(
-    //         $_SESSION['user_id'],
-    //         $tacPhamId
-    //     );
-
-    //     $this->success(
-    //         'Kiểm tra yêu thích',
-    //         [
-    //             'favorite' => $exists ? true : false
-    //         ]
-    //     );
-    // }
+   
     public function check()
     {
         \App\Middleware\AuthMiddleware::check();
