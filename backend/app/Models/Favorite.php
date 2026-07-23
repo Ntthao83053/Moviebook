@@ -70,20 +70,7 @@ class Favorite extends Model
         ]) !== false;
     }
 
-    /**
-     * Xóa yêu thích
-     */
-    // public function delete($userId, $tacPhamId)
-    // {
-    //     $sql = "DELETE FROM favorites
-    //             WHERE nguoi_dung_id = ?
-    //             AND tac_pham_id = ?";
-
-    //     return $this->query($sql, [
-    //         $userId,
-    //         $tacPhamId
-    //     ]) !== false;
-    // }\
+    
     public function remove($userId, $tacPhamId)
     {
         $sql = "DELETE FROM favorites
