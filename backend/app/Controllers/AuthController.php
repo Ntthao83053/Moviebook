@@ -102,16 +102,7 @@ class AuthController extends Controller {
         $this->success('Đăng xuất thành công');
     }
 
-    /**
-     * POST /forgot-password
-     * Body: { email }
-     *
-     * - Nếu email thuộc tài khoản 'user': gửi OTP qua email thật (SMTP/PHPMailer).
-     * - Nếu email thuộc tài khoản 'admin': trả OTP thẳng trong response (chế độ demo,
-     *   không cần cấu hình SMTP) để hiển thị ngay trên giao diện.
-     * - Nếu email không tồn tại: vẫn trả về thông báo thành công chung chung
-     *   (không tiết lộ email có tồn tại hay không, tránh dò quét tài khoản).
-     */
+    
     public function forgotPassword() {
         $data = $this->input();
         $email = trim($data['email'] ?? '');
