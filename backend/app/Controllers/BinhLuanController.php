@@ -19,7 +19,7 @@ class BinhLuanController extends Controller
     }
 
     /**
-     * POST /binhluan
+     
      * Body: { tac_pham_id, noi_dung, parent_id (optional - null nếu là bình luận gốc) }
      */
     public function store()
@@ -61,10 +61,7 @@ class BinhLuanController extends Controller
         }
     }
 
-    /**
-     * GET /binhluan/{tacPhamId}
-     * Trả về toàn bộ bình luận của 1 tác phẩm dưới dạng cây lồng nhau.
-     */
+  
 
 
 
@@ -82,10 +79,7 @@ class BinhLuanController extends Controller
         $this->success('Danh sách bình luận', $tree);
     }
 
-    /**
-     * PUT /binhluan/{id} - Body: { noi_dung }
-     * Chỉ chủ bình luận hoặc admin mới được sửa.
-     */
+   
     public function update()
     {
         \App\Middleware\AuthMiddleware::check();
@@ -122,14 +116,14 @@ class BinhLuanController extends Controller
         }
     }
     /**
-     * DELETE /binhluan/{id}
+     
      * Chỉ chủ bình luận hoặc admin mới được xóa. Xóa gốc sẽ xóa luôn các phản hồi con (CASCADE).
      */
     public function destroy()
     {
         \App\Middleware\AuthMiddleware::check();
 
-        $id = $this->getId();   // <-- sửa dòng này
+        $id = $this->getId();   
         $comment = $this->binhLuanModel->find($id);
 
         if (!$comment) {
