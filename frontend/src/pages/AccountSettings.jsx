@@ -70,8 +70,6 @@ const AccountSettings = () => {
       const formData = new FormData();
       formData.append('avatar', avatarFile);
 
-      // Bỏ header 'Content-Type: application/json' mặc định để trình duyệt
-      // tự sinh boundary cho multipart/form-data
       const res = await api.post('/profile/avatar', formData, {
         headers: { 'Content-Type': undefined },
       });
