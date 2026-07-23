@@ -3,16 +3,7 @@ import { toast } from 'react-toastify';
 import { FaEdit, FaTrash, FaPlus, FaTimes } from 'react-icons/fa';
 import api from '../api/api';
 
-// const EMPTY_TACPHAM = {
-//   id: null,
-//   loai: 'phim',
-//   tieu_de: '',
-//   nguoi_sang_tao: '',
-//   nam_phat_hanh: '',
-//   mo_ta: '',
-//   anh_bia: '',
-//   the_loai_ids: []
-// };
+
 const EMPTY_TACPHAM = {
   id: null,
   loai: "phim",
