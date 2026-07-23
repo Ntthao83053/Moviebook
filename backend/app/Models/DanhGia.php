@@ -8,12 +8,7 @@ use PDO;
 class DanhGia extends Model {
     protected $table = 'danh_gia';
 
-    /**
-     * Chấm điểm cho tác phẩm.
-     * Nhờ UNIQUE KEY(nguoi_dung_id, tac_pham_id) ở tầng DB, dùng
-     * INSERT ... ON DUPLICATE KEY UPDATE để: nếu chưa từng đánh giá -> tạo mới,
-     * nếu đã đánh giá rồi -> cập nhật lại điểm (không tạo bản ghi trùng).
-     */
+   
     public function upsert($nguoiDungId, $tacPhamId, $diem) {
         $sql = "INSERT INTO {$this->table} (nguoi_dung_id, tac_pham_id, diem)
                 VALUES (?, ?, ?)
