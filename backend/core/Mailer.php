@@ -56,39 +56,6 @@ class Mailer
             die($e->getMessage());
         }
 
-        // try {
-        //     // var_dump($_ENV);
-        //     // exit;
-        //     echo "<pre>";
-        //     print_r($_ENV);
-        //     exit;
-        //     $mail->isSMTP();
-        //     $mail->Host = $_ENV['MAIL_HOST'] ?? 'smtp.gmail.com';
-        //     $mail->SMTPAuth = true;
-        //     $mail->Username = $_ENV['MAIL_USERNAME'] ?? '';
-        //     $mail->Password = $_ENV['MAIL_PASSWORD'] ?? '';
-        //     $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
-        //     $mail->Port = (int) ($_ENV['MAIL_PORT'] ?? 587);
-        //     $mail->CharSet = 'UTF-8';
-
-        //     $mail->setFrom(
-        //         $_ENV['MAIL_FROM_ADDRESS'] ?? $mail->Username,
-        //         $_ENV['MAIL_FROM_NAME'] ?? 'MovieBook'
-        //     );
-        //     $mail->addAddress($toEmail, $toName);
-
-        //     $mail->isHTML(true);
-        //     $mail->Subject = $subject;
-        //     $mail->Body = $htmlBody;
-
-        //     $mail->SMTPDebug = 2;
-        //     $mail->Debugoutput = 'html';
-
-        //     $mail->send();
-        //     return true;
-        // } catch (PHPMailerException $e) {
-        //     error_log('[Mailer] Gửi email thất bại: ' . $mail->ErrorInfo);
-        //     return false;
-        // }
+       
     }
 }
