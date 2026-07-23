@@ -9,13 +9,7 @@ class TacPham extends Model
 {
     protected $table = 'tac_pham';
 
-    /**
-     * Tra cứu / tìm kiếm tác phẩm theo:
-     * - loai: 'phim' | 'sach'
-     * - q: từ khóa tìm trong tiêu đề HOẶC tác giả/đạo diễn
-     * - the_loai_id: lọc theo thể loại
-     * Kèm điểm trung bình + số lượt đánh giá (AVG/COUNT + GROUP BY).
-     */
+    
     public function search($filters = [])
     {
         $where = [];
@@ -60,9 +54,6 @@ class TacPham extends Model
         return $stmt ? $stmt->fetchAll(PDO::FETCH_ASSOC) : [];
     }
 
-    /**
-     * Chi tiết 1 tác phẩm + điểm trung bình, số lượt đánh giá, danh sách thể loại.
-     */
     public function findDetail($id)
     {
         $sql = "SELECT
@@ -92,19 +83,7 @@ class TacPham extends Model
         return $tacPham;
     }
 
-    // public function create($data) {
-    //     $sql = "INSERT INTO {$this->table} (loai, tieu_de, nguoi_sang_tao, nam_phat_hanh, mo_ta, anh_bia)
-    //             VALUES (?, ?, ?, ?, ?, ?)";
-    //     $stmt = $this->query($sql, [
-    //         $data['loai'],
-    //         $data['tieu_de'],
-    //         $data['nguoi_sang_tao'] ?? null,
-    //         $data['nam_phat_hanh'] ?? null,
-    //         $data['mo_ta'] ?? null,
-    //         $data['anh_bia'] ?? null,
-    //     ]);
-    //     return $stmt ? $this->db->lastInsertId() : false;
-    // }
+    
     public function create($data)
     {
         $sql = "INSERT INTO {$this->table}
@@ -158,21 +137,7 @@ class TacPham extends Model
         return $this->ganTheLoai($tacPhamId, $theLoaiIds);
     }
 
-    // public function update($id, $data) {
-    //     $sql = "UPDATE {$this->table}
-    //             SET loai = ?, tieu_de = ?, nguoi_sang_tao = ?, nam_phat_hanh = ?, mo_ta = ?, anh_bia = ?
-    //             WHERE id = ?";
-    //     $stmt = $this->query($sql, [
-    //         $data['loai'],
-    //         $data['tieu_de'],
-    //         $data['nguoi_sang_tao'] ?? null,
-    //         $data['nam_phat_hanh'] ?? null,
-    //         $data['mo_ta'] ?? null,
-    //         $data['anh_bia'] ?? null,
-    //         $id,
-    //     ]);
-    //     return $stmt !== false;
-    // }
+    
     public function update($id, $data)
     {
 
